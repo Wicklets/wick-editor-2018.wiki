@@ -1,6 +1,6 @@
 *Wick Roadmap*
 
-**This place is a mess**
+**This place is a mess can you even call it a roadmap**
 
 ***Project compression***
 
