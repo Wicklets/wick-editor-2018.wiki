@@ -4,11 +4,9 @@
 
 ***Project compression***
 
-Auto convert/compress imported sounds (to ~45-90kbps ogg?) (http://higuma.github.io/ogg-vorbis-encoder-js/)
-
-Asset list (to avoid duplicates of large binary blobs, esp big sounds+images)
-
-Minify entire HTML file? (& make sure all libs are minified)
+* Auto convert/compress imported sounds (to ~45-90kbps ogg?) (http://higuma.github.io/ogg-vorbis-encoder-js/)
+* Asset list (to avoid duplicates of large binary blobs, esp big sounds+images)
+* Minify entire HTML file? (& make sure all libs are minified)
 
 
 ***Game publishing tools***
