@@ -26,7 +26,6 @@
 * Background removal tool
 * Line tool
 * Crop tool
-* better Image editing tools (magic wand, slic, break apart, )
 * Dropper tool current color display
 * Zoom box
 
