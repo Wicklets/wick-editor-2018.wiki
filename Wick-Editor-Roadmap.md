@@ -15,37 +15,39 @@
 
 ***Asset handling***
 
-* Load Images from a URL (cross domain issues? See http://scanova.io/blog/engineering/2014/06/09/fabric-js-slow-rendering-issues-cors/ )
+* Load Images from a URL (cross domain issues? See http://scanova.io/blog/engineering/2014/06/09/fabric-js-slow-rendering-issues-cors/)
 * Record sounds straight from the mic (http://higuma.github.io/ogg-vorbis-encoder-js/ requires HTTPS, github pages has free https using github.io domain)
 * Library/tree view
 * Manual SVG rasterization
 * Custom fonts
 
+***Tools***
+
+* Eraser tool
+* Polygon Tool
+* Background removal tool
+* Line tool
+* Crop tool
+* better Image editing tools (magic wand, slic, break apart, )
+* Dropper tool current color display
+* Zoom box
+
 ***Interface***
 
 * Good tween interface
-* Eraser tool
-* Polygon Tool
-* Create button options
-* Line tool
-* Background removal tool
+* "Create button" (makes a symbol with frames for mouse rollover and release) (like flash!)
 * Anchor points
-* dang draggable frames by the corner
+* stretchable frames (by corners)
 * Selectable frames + convert frames to symbol
-* Zoom box
 * sounds streaming in frames
 * paste in place
-* better Image editing tools (magic wand, slic, break apart, )
-* Dropper tool current color display
 * Timeframes (frames that stop the playhead and only continue after x amount of time passes)
 * Custom cursors on wickobjects hovered over
 * "Edit root object scripts" button? (for globals)
-* VCam
 * Onion skinning optimization
 * Better Fabric Interface 
-* onRelease/onRollover
 * Copy/paste polyfills
-* Cropper tool
+* VCam + camera position
 
 ***Project export***
 
