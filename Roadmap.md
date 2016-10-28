@@ -31,6 +31,7 @@
 
 ***Interface***
 
+* Replace right click menu with this: http://swisnl.github.io/jQuery-contextMenu/demo.html
 * Good tween interface
 * "Create button" (makes a symbol with frames for mouse rollover and release) (like flash!)
 * Anchor points
