@@ -1,5 +1,3 @@
-**This place is a mess can you even call it a roadmap**
-
 ***Project compression***
 
 * Auto convert/compress imported sounds (to ~45-90kbps ogg?) (http://higuma.github.io/ogg-vorbis-encoder-js/)
@@ -9,15 +7,15 @@
 ***Game publishing tools***
 
 * Create Ad Integration Support For Mobile and Online Projects
-* App export / wick player in app stores / webview generators
+* mobile app export?
+* wick player in mobile app stores?
+* webview generators?
 
 ***Asset handling***
 
-* Load Images from a URL (cross domain issues? See http://scanova.io/blog/engineering/2014/06/09/fabric-js-slow-rendering-issues-cors/)
-* Record sounds straight from the mic (http://higuma.github.io/ogg-vorbis-encoder-js/ requires HTTPS, github pages has free https using github.io domain)
-* Library/tree view
-* Manual SVG rasterization
-* Custom fonts
+* _Load Images from a URL (cross domain issues? See http://scanova.io/blog/engineering/2014/06/09/fabric-js-slow-rendering-issues-cors/)_
+* _Record sounds straight from the mic (http://higuma.github.io/ogg-vorbis-encoder-js/ requires HTTPS, github pages has free https using github.io domain)_
+* _Custom fonts_
 
 ***Tools***
 
@@ -37,14 +35,17 @@
 * stretchable frames (by corners)
 * Selectable frames + convert frames to symbol
 * sounds streaming in frames
-* paste in place
 * Timeframes (frames that stop the playhead and only continue after x amount of time passes)
 * Custom cursors on wickobjects hovered over
 * "Edit root object scripts" button? (for globals)
-* Onion skinning optimization
-* Better Fabric Interface 
 * Copy/paste polyfills
 * VCam + camera position
+* Library/tree view
+
+***Optimizations***
+
+* Onion skinning optimization
+* Better Fabric Interface 
 
 ***Project export***
 
