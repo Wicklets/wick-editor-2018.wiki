@@ -58,6 +58,7 @@
 
 * HTML Snippets
 * WebVR renderer
+* Multi-user editor
 * Networked Wick
 * Stats.js https://github.com/mrdoob/stats.js/ toggleable performance monitoring
 * Physics engine (?)
