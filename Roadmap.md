@@ -29,6 +29,7 @@
 
 ***Interface***
 
+* Edit symbol animation (border grows to contain whole screen, screen fades slightly)
 * Good tween interface
 * "Create button" (makes a symbol with frames for mouse rollover and release) (like flash!)
 * Anchor points
