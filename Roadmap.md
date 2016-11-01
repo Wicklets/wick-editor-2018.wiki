@@ -2,39 +2,30 @@
 
 * Auto convert/compress imported sounds (to ~45-90kbps ogg?) (http://higuma.github.io/ogg-vorbis-encoder-js/)
 * Asset list (to avoid duplicates of large binary blobs, esp big sounds+images)
-* Minify entire HTML file? (& make sure all libs are minified)
-
-***Game publishing tools***
-
-* Create Ad Integration Support For Mobile and Online Projects
-* mobile app export?
-* wick player in mobile app stores?
-* webview generators?
 
 ***Asset handling***
 
-* Load Images from a URL (cross domain issues? See http://scanova.io/blog/engineering/2014/06/09/fabric-js-slow-rendering-issues-cors/)
 * Record sounds straight from the mic (http://higuma.github.io/ogg-vorbis-encoder-js/ requires HTTPS, github pages has free https using github.io domain)
 * Custom fonts
 
 ***Tools***
 
+* _Crop tool_
+* _Background removal tool_
 * Eraser tool
 * Polygon Tool
-* Background removal tool
 * Line tool
-* Crop tool
 * Dropper tool current color display
 * Zoom box
 
 ***Interface***
 
-_* Edit symbol animation (border grows to contain whole screen, screen fades slightly)
-* Good tween interface
-* "Create button" (makes a symbol with frames for mouse rollover and release) (like flash!)
-* stretchable frames (by corners)
-* sounds streaming in frames
-* VCam + camera position_
+* _Edit symbol animation (border grows to contain whole screen, screen fades slightly)_
+* _Good tween interface_
+* _"Create button" (makes a symbol with frames for mouse rollover and release) (like flash!)_
+* _stretchable frames (by corners)_
+* _sounds streaming in frames_
+* _VCam + camera position_
 * Anchor points
 * Selectable frames + convert frames to symbol
 * Timeframes (frames that stop the playhead and only continue after x amount of time passes)
@@ -45,25 +36,22 @@ _* Edit symbol animation (border grows to contain whole screen, screen fades sli
 ***Optimizations***
 
 * Onion skinning optimization
-* Better Fabric Interface 
+* Better system for fabric canvas syncing
 
 ***Project export***
 
+* _GIF export (entire project and also individual symbols)_
+* _Exportable/Downloadable objects_
 * Video export
-* GIF export (entire project and also individual symbols)
-* Exportable/Downloadable objects
 
 ***Experimental editor/player features***
 
+* _WebVR renderer_
+* _Networked Wick_
+* _Stats.js https://github.com/mrdoob/stats.js/ toggleable performance monitoring_
+* _Stretchy player_
 * HTML Snippets
-* WebVR renderer
 * Multi-user editor
-* Networked Wick
-* Stats.js https://github.com/mrdoob/stats.js/ toggleable performance monitoring
 * Physics engine (?)
 * Shaders
-* HD rasterized SVGs option
-* Native Player
-* Unity Player? (for VR and also because unity)
-* Stretchy player
 * Native Editor with node for: proper filesystem stuff (like ctrl-s saves to disk) and built in networking tools/wickserver
