@@ -29,18 +29,17 @@
 
 ***Interface***
 
-* Edit symbol animation (border grows to contain whole screen, screen fades slightly)
+_* Edit symbol animation (border grows to contain whole screen, screen fades slightly)
 * Good tween interface
 * "Create button" (makes a symbol with frames for mouse rollover and release) (like flash!)
-* Anchor points
 * stretchable frames (by corners)
-* Selectable frames + convert frames to symbol
 * sounds streaming in frames
+* VCam + camera position_
+* Anchor points
+* Selectable frames + convert frames to symbol
 * Timeframes (frames that stop the playhead and only continue after x amount of time passes)
 * Custom cursors on wickobjects hovered over
 * "Edit root object scripts" button? (for globals)
-* Copy/paste polyfills
-* VCam + camera position
 * Library/tree view
 
 ***Optimizations***
