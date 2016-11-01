@@ -48,7 +48,6 @@
 
 * _WebVR renderer_
 * _Networked Wick_
-* _Stats.js https://github.com/mrdoob/stats.js/ toggleable performance monitoring_
 * _Stretchy player_
 * HTML Snippets
 * Multi-user editor
