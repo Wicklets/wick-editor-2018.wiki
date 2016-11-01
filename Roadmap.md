@@ -1,3 +1,9 @@
+***Docs***
+
+* _Documentation_
+* _Tutorials_
+* _Examples_
+
 ***Project compression***
 
 * Auto convert/compress imported sounds (to ~45-90kbps ogg?) (http://higuma.github.io/ogg-vorbis-encoder-js/)
