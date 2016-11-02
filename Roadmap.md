@@ -47,7 +47,6 @@
 
 ***Project export***
 
-* _Fullscreen!!!_
 * _GIF export (entire project and also individual symbols)_
 * Video export
 
