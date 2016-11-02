@@ -48,7 +48,6 @@
 ***Project export***
 
 * _GIF export (entire project and also individual symbols)_
-* _Exportable/Downloadable objects_
 * Video export
 
 ***Experimental editor/player features***
