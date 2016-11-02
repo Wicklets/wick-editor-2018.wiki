@@ -18,7 +18,7 @@
 
 * _Crop tool_
 * _Background removal tool_
-* _Dropdown menu for pen tool sizes_
+* Dropdown menu for pen tool sizes
 * Eraser tool
 * Polygon Tool
 * Line tool
