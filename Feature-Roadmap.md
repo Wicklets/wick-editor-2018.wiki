@@ -1,9 +1,3 @@
-***Docs***
-
-* _Documentation_
-* _Tutorials_
-* _Examples_
-
 ***Project compression***
 
 * Auto convert/compress imported sounds (to ~45-90kbps ogg?) (http://higuma.github.io/ogg-vorbis-encoder-js/)
@@ -39,11 +33,6 @@
 * Custom cursors on wickobjects hovered over
 * "Edit root object scripts" button? (for globals)
 * Library/tree view
-
-***Optimizations***
-
-* Onion skinning optimization
-* Better system for fabric canvas syncing
 
 ***Project export***
 
