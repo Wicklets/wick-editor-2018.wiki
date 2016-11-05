@@ -1,4 +1,4 @@
-Common
+**Common**
 * this
 * root
 * parent
@@ -15,7 +15,7 @@ Common
 * stopAllSounds()
 * isKeyDown(keyString)
 
-Wick Objects
+**Wick Objects**
 * x
 * y
 * scaleX
@@ -36,7 +36,7 @@ Wick Objects
 * playSound(volume)
 * stopSound()
 
-Project
+**Project**
 * width
 * height
 * framerate
