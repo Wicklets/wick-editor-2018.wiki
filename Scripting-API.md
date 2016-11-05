@@ -1,3 +1,21 @@
+Common
+* this
+* root
+* parent
+* project
+* mouse
+* keys
+* key
+* play()
+* stop()
+* gotoAndPlay(frame)
+* gotoAndStop(frame)
+* gotoNextFrame()
+* gotoPrevFrame()
+* stopAllSounds()
+* isKeyDown(keyString)
+
+Wick Objects
 * x
 * y
 * scaleX
@@ -7,8 +25,18 @@
 * flipY
 * opacity
 * text
-
+* play()
+* stop()
+* gotoAndPlay(frame)
+* gotoAndStop(frame)
+* gotoNextFrame()
+* gotoPrevFrame()
 * clone()
+* hitTest(object)
+* playSound(volume)
+* stopSound()
 
-* resolution
-* 
+Project
+* width
+* height
+* framerate
