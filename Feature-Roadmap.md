@@ -19,7 +19,7 @@
 
 ***Scrpting API***
 
-* VCam + camera position
+* VCam + camera position/zoom/rotation
 * "Create button" (makes a symbol with frames for mouse rollover and release) (like flash!)
 * Custom cursors on wickobjects hovered over
 
