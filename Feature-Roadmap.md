@@ -25,6 +25,8 @@
 
 ***Interface***
 
+* Tweens
+* Onion Skinning
 * Dropper tool current color display
 * Zoom box if you drag mouse with zoom
 * Sounds streaming in frames
