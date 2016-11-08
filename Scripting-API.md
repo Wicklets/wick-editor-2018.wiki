@@ -35,6 +35,18 @@
 * hitTest(object)
 * playSound(volume)
 * stopSound()
+* moveUp(delta)
+* moveDown(delta)
+* moveLeft(delta)
+* moveRight(delta)
+* rotateCW(theta)
+* rotateCCW(theta)
+* scale(scaleFactor)
+* scaleWidth(scaleFactor)
+* scaleHeight(scaleFactor)
+* flipHorizontal()
+* flipVertical()
+* setOpacity(opacity)
 
 **Project**
 * width
