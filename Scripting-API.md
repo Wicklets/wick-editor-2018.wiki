@@ -1,3 +1,5 @@
+There have a few builtin functions and variables for programmatically controlling and modifying Wick Objects.
+
 **Common**
 * `this`
 * `root`
