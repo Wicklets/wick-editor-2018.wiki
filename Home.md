@@ -1,1 +1,1 @@
-Welcome to the wick wiki!
+Welcome to the Wick wiki!
