@@ -50,6 +50,7 @@ There have a few builtin functions and variables for programmatically controllin
 * `flipVertical()`
 * `setOpacity(opacity)`
 * `hoveredOver`
+* `hoverCursor`
 
 **Project**
 * `width`
