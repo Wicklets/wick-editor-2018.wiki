@@ -5,7 +5,7 @@
 * **Eraser tool**
 * **Scriptable frames**
 * **Tweens**
-* **Camera position**/zoom/rotation
+* **Camera**
 * **"Create button" (makes a symbol with frames for mouse rollover and release) (like flash!)**
 
 ***Project compression***
