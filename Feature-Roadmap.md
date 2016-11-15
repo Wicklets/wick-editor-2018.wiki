@@ -1,11 +1,8 @@
-***High Priority***
+**Scripting API**
 
-* **Crop (https://github.com/fengyuanchen/cropper)**
-* **Background removal**
-* **Scriptable frames**
-* **Tweens**
-* **Camera**
-* **"Create button" (makes a symbol with frames for mouse rollover and release) (like flash!)**
+* Camera
+* Scriptable frames
+* "Create button" (makes a symbol with frames for mouse rollover and release) (like flash)
 
 ***Project compression***
 
@@ -29,6 +26,9 @@
 * Dropper tool current color display
 * Zoom box if you drag mouse with zoom
 * Sounds streaming in frames
+* Tweens
+* Crop (https://github.com/fengyuanchen/cropper)
+* Background removal
 
 ***Experimental***
 
