@@ -16,7 +16,6 @@
 
 ***Interface***
 
-* Zoom box if you drag mouse with zoom
 * Sounds streaming in frames
 * Tweens
 * Crop (https://github.com/fengyuanchen/cropper)
