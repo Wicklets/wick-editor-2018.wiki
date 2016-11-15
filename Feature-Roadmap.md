@@ -2,7 +2,6 @@
 
 * **Crop (https://github.com/fengyuanchen/cropper)**
 * **Background removal**
-* **Eraser tool**
 * **Scriptable frames**
 * **Tweens**
 * **Camera**
@@ -23,6 +22,7 @@
 * Dropdown menu for pen tool sizes
 * Polygon Tool
 * Line tool
+* Eraser tool
 
 ***Interface***
 
