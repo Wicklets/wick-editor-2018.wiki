@@ -14,16 +14,8 @@
 * Record sounds straight from the mic (http://higuma.github.io/ogg-vorbis-encoder-js/ requires HTTPS, github pages has free https using github.io domain)
 * Custom fonts
 
-***Tools***
-
-* Dropdown menu for pen tool sizes
-* Polygon Tool
-* Line tool
-* Eraser tool
-
 ***Interface***
 
-* Dropper tool current color display
 * Zoom box if you drag mouse with zoom
 * Sounds streaming in frames
 * Tweens
