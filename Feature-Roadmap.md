@@ -18,9 +18,3 @@
 
 * Sounds streaming in frames
 * Tweens
-
-***Experimental***
-
-* WebVR renderer
-* Networked Wick
-* Stretchy player
