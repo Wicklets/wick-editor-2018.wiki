@@ -18,8 +18,6 @@
 
 * Sounds streaming in frames
 * Tweens
-* Crop (https://github.com/fengyuanchen/cropper)
-* Background removal
 
 ***Experimental***
 
