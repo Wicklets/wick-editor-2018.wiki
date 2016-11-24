@@ -1,8 +1,11 @@
-***Scripting API***
+***Highest Priority***
 
 * Camera
 * Scriptable frames
 * "Create button" (makes a symbol with frames for mouse rollover and release) (like flash)
+* Sounds streaming in frames
+* Tweens
+* Copy/paste frames
 
 ***Project compression***
 
@@ -13,8 +16,3 @@
 
 * Record sounds straight from the mic (http://higuma.github.io/ogg-vorbis-encoder-js/ requires HTTPS, github pages has free https using github.io domain)
 * Custom fonts
-
-***Interface***
-
-* Sounds streaming in frames
-* Tweens
