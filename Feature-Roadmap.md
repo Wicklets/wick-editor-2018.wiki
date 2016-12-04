@@ -12,3 +12,4 @@
 * Custom fonts
 * zip export + Newgrounds/kongregate tests
 * Blob detection autocrop
+* eval() optimization & tab view for functions
