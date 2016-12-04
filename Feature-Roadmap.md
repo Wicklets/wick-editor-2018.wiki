@@ -2,17 +2,13 @@
 
 * Camera
 * Scriptable frames
-* "Create button" (makes a symbol with frames for mouse rollover and release) (like flash)
+* Mouse release/rollout events
 * Sounds streaming in frames
 * Tweens
 * Copy/paste frames
-
-***Project compression***
-
-* Auto convert/compress imported sounds (to ~45-90kbps ogg?) (http://higuma.github.io/ogg-vorbis-encoder-js/)
-* Asset list (to avoid duplicates of large binary blobs, esp big sounds+images)
-
-***Asset handling***
-
-* Record sounds straight from the mic (http://higuma.github.io/ogg-vorbis-encoder-js/ requires HTTPS, github pages has free https using github.io domain)
+* Distribute to frames
+* HitTest tolerance
+* WickObject delete()
 * Custom fonts
+* zip export + Newgrounds/kongregate tests
+* Blob detection autocrop
