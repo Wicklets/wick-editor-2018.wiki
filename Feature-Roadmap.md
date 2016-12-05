@@ -14,5 +14,5 @@
 * Blob detection autocrop
 * eval() optimization & tab view for functions
 
-*** Experimental / Possible Future Additions ***
+***Experimental / Possible Future Additions***
 * Image commenting for the code editor
