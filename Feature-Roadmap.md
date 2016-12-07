@@ -2,6 +2,7 @@
 
 * Camera
 * Scriptable frames
+* Frame state save option
 * Mouse release/rollout events
 * Sounds streaming in frames
 * Tweens
