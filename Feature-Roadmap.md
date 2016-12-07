@@ -13,6 +13,7 @@
 * zip export + Newgrounds/kongregate tests
 * Blob detection autocrop
 * eval() optimization & tab view for functions
+* Networked wick (http://gun.js.org/#step1 gun.js?)
 
 ***Experimental / Possible Future Additions***
 * Image commenting for the code editor
