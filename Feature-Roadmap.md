@@ -15,6 +15,7 @@
 * eval() optimization & tab view for functions
 * Networked wick (http://gun.js.org/#step1 gun.js?)
 * Web OSC compatibility for Wick 
+* Builtin player runs in editor window instead of separate screen
 
 ***Experimental / Possible Future Additions***
 * Image commenting for the code editor
