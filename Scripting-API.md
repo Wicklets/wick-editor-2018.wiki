@@ -51,6 +51,7 @@ There are a few builtin functions and variables for programmatically controlling
 * `setOpacity(opacity)`
 * `hoveredOver`
 * `hoverCursor`
+* 'delete()'
 
 **Project**
 * `width`
