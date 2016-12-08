@@ -3,7 +3,7 @@
 * Sounds streaming in frames
 * Tweens
 * HitTest offset/xy tolerance/roundness, & rect rotation
-* zip export + Newgrounds/kongregate tests
+* zip/dir export + Newgrounds/kongregate tests
 * Copy/paste frames
 
 ***Top priority after core features are done***
