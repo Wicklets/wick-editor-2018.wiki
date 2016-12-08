@@ -1,6 +1,5 @@
 ***Highest Priority***
 
-* Frame state save option
 * Sounds streaming in frames
 * Tweens
 * HitTest offset/xy tolerance/roundness, & rect rotation
