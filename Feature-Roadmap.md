@@ -3,7 +3,6 @@
 * Sounds streaming in frames
 * Tweens
 * HitTest offset/xy tolerance/roundness, & rect rotation
-* WickObject delete()
 * zip export + Newgrounds/kongregate tests
 * Copy/paste frames
 
