@@ -8,7 +8,7 @@
 * Tweens
 * Copy/paste frames
 * Distribute to frames
-* HitTest offset/xy tolerance/roundness
+* HitTest offset/xy tolerance/roundness, & rect rotation
 * WickObject delete()
 * Custom fonts
 * zip export + Newgrounds/kongregate tests
