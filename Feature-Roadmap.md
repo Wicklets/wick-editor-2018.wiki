@@ -1,6 +1,5 @@
 ***Highest Priority***
 
-* Scriptable frames
 * Frame state save option
 * Sounds streaming in frames
 * Tweens
