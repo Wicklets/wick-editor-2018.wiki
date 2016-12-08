@@ -6,6 +6,7 @@
 * HitTest offset/xy tolerance/roundness, & rect rotation
 * WickObject delete()
 * zip export + Newgrounds/kongregate tests
+* Copy/paste frames
 
 ***Top priority after core features are done***
 * Networked wick (http://gun.js.org/#step1 gun.js?)
@@ -13,7 +14,6 @@
 * eval() optimization & tab view for functions
 
 ***Would be nice in the near future***
-* Copy/paste frames
 * Distribute to frames
 * Custom fonts
 * Builtin player runs in editor window instead of separate screen
