@@ -4,7 +4,7 @@
 * Tweens
 * HitTest offset/xy tolerance/roundness, & rect rotation (could use https://github.com/jriecken/sat-js?)
 * zip/dir export + Newgrounds/kongregate tests
-* Copy/paste frames
+* Copy/paste, drag to move, and drag to stretch frames
 
 ***Top priority after core features are done***
 * Networked wick (http://gun.js.org/#step1 gun.js?)
