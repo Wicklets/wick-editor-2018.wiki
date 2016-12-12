@@ -7,6 +7,7 @@
 * zip/dir export + Newgrounds/kongregate tests (https://stuk.github.io/jszip/)
 * Camera
 * Blob detection autocrop (http://blog.acipo.com/blob-detection-js/)
+* Preloaders
 
 ***Experimental / Possible Future Additions***
 * Networked wick (http://gun.js.org/#step1 gun.js?)
