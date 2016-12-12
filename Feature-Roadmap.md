@@ -4,7 +4,6 @@
 * Copy/paste, drag to move, and drag to stretch frames
 * Sounds streaming in frames (howler.js can do this https://howlerjs.com/)
 * HitTest offset/xy tolerance/roundness, & rect rotation (could use https://github.com/jriecken/sat-js?)
-* zip/dir export + Newgrounds/kongregate tests (https://stuk.github.io/jszip/)
 * Camera
 * Blob detection autocrop (http://blog.acipo.com/blob-detection-js/)
 * Preloaders
