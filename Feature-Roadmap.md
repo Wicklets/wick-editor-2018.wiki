@@ -1,6 +1,8 @@
 ***High Priority***
 
 * Better recursive timeline GUI
+* Mobile Website
+* Mobile Player Bugs
 * Tweens interface (design and implementation)
 * Copy/paste, drag to move, and drag to stretch frames
 * Sounds streaming in frames (howler.js can do this https://howlerjs.com/)
@@ -9,7 +11,7 @@
 * Blob detection autocrop (http://blog.acipo.com/blob-detection-js/)
 * Preloaders
 * Frame thumbnails
-* Player that fills the whole screen
+* Player that stretches to fill the whole screen
 * Mouse rollover/rollout, mouseup events
 * Warning on WickObjects with same names on same frame
 * Symbols with no scripts = group, gray border, Symbols with scripts = green border
