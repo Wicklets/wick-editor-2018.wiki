@@ -9,6 +9,7 @@
 * Preloaders
 * Frame thumbnails
 * Player that fills the whole screen
+* Mouse rollover/rollout, mouseup events
 
 ***Experimental / Possible Future Additions***
 * Networked wick (http://gun.js.org/#step1 gun.js?)
