@@ -16,6 +16,8 @@ There are a few builtin functions and variables for programmatically controlling
 * `gotoPrevFrame()`
 * `stopAllSounds()`
 * `isKeyDown(keyString)`
+* `showCursor()`
+* `hideCursor()`
 
 **Wick Objects**
 * `x`
