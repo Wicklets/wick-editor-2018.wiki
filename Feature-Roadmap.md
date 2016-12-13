@@ -8,6 +8,7 @@
 * Blob detection autocrop (http://blog.acipo.com/blob-detection-js/)
 * Preloaders
 * Frame thumbnails
+* Player that fills the whole screen
 
 ***Experimental / Possible Future Additions***
 * Networked wick (http://gun.js.org/#step1 gun.js?)
