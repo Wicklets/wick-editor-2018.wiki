@@ -10,7 +10,7 @@
 * Frame thumbnails
 * Player that fills the whole screen
 * Mouse rollover/rollout, mouseup events
-* Warning on WickObjects with duplicate names
+* Warning on WickObjects with same names on same frame
 
 ***Experimental / Possible Future Additions***
 * Networked wick (http://gun.js.org/#step1 gun.js?)
