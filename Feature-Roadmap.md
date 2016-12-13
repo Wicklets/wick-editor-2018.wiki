@@ -7,6 +7,7 @@
 * Camera
 * Blob detection autocrop (http://blog.acipo.com/blob-detection-js/)
 * Preloaders
+* Frame thumbnails
 
 ***Experimental / Possible Future Additions***
 * Networked wick (http://gun.js.org/#step1 gun.js?)
