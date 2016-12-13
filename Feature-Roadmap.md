@@ -1,5 +1,6 @@
 ***High Priority***
 
+* Better recursive timeline GUI
 * Tweens interface (design and implementation)
 * Copy/paste, drag to move, and drag to stretch frames
 * Sounds streaming in frames (howler.js can do this https://howlerjs.com/)
