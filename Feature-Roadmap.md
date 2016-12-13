@@ -12,12 +12,14 @@
 * Preloaders
 * Frame thumbnails
 * Player that stretches to fill the whole screen
+* Fullscreen
 * Mouse rollover/rollout, mouseup events
 * Warning on WickObjects with same names on same frame
 * Symbols with no scripts = group, gray border, Symbols with scripts = green border
 * Keyboard shortcut for switching between scripting tabs
 
 ***Experimental / Possible Future Additions***
+* Controller support
 * Networked wick (http://gun.js.org/#step1 gun.js?)
 * Tab view for functions
 * Per-pixel hitTest (like this https://github.com/jriecken/sat-js)
