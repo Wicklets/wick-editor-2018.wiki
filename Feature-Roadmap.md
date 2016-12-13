@@ -13,6 +13,7 @@
 * Mouse rollover/rollout, mouseup events
 * Warning on WickObjects with same names on same frame
 * Symbols with no scripts = group, gray border, Symbols with scripts = green border
+* Keyboard shortcut for switching between scripting tabs
 
 ***Experimental / Possible Future Additions***
 * Networked wick (http://gun.js.org/#step1 gun.js?)
