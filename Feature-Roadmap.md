@@ -18,6 +18,7 @@
 * Symbols with no scripts = group, gray border, Symbols with scripts = green border
 * Keyboard shortcut for switching between scripting tabs
 * Better GIF compression
+* Left/right text alignment
 
 ***Experimental / Possible Future Additions***
 * Per-pixel effects / shaders
