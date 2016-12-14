@@ -23,6 +23,7 @@
 * Per-pixel effects / shaders
 * Controller support
 * Networked wick (http://gun.js.org/#step1 gun.js?)
+* In-browser tool for Wick project data extraction (images/sounds/scripts etc)
 * Tab view for functions
 * Per-pixel hitTest (like this https://github.com/jriecken/sat-js)
 * Builtin player runs in editor window instead of separate screen
