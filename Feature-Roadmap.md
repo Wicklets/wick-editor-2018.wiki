@@ -17,6 +17,7 @@
 * Warning on WickObjects with same names on same frame
 * Symbols with no scripts = group, gray border, Symbols with scripts = green border
 * Keyboard shortcut for switching between scripting tabs
+* Better GIF compression
 
 ***Experimental / Possible Future Additions***
 * Per-pixel effects / shaders
