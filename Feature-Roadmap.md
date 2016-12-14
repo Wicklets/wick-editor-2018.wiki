@@ -19,6 +19,7 @@
 * Keyboard shortcut for switching between scripting tabs
 
 ***Experimental / Possible Future Additions***
+* Per-pixel effects / shaders
 * Controller support
 * Networked wick (http://gun.js.org/#step1 gun.js?)
 * Tab view for functions
