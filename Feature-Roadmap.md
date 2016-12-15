@@ -19,6 +19,7 @@
 * Keyboard shortcut for switching between scripting tabs
 * Better GIF compression
 * Left/right text alignment
+* Random range function
 
 ***Experimental / Possible Future Additions***
 * Per-pixel effects / shaders
