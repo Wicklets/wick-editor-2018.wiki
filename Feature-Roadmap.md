@@ -1,6 +1,7 @@
 ***High Priority***
 
 * Better recursive timeline GUI
+* Insert frame (add frame between existing frames)
 * Mobile Website
 * Mobile Player Bugs
 * Tweens interface (design and implementation)
