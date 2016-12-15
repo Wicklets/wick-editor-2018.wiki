@@ -20,6 +20,7 @@
 * Better GIF compression
 * Left/right text alignment
 * Random range function
+* New project dialogue 
 
 ***Experimental / Possible Future Additions***
 * Per-pixel effects / shaders
