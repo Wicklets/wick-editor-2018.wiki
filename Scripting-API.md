@@ -28,7 +28,7 @@ There are a few builtin functions and variables for programmatically controlling
 * `flipX`
 * `flipY`
 * `opacity`
-* `text`
+* `setText(text)`
 * `play()`
 * `stop()`
 * `gotoAndPlay(frame)`
