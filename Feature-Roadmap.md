@@ -34,3 +34,4 @@
 * Image commenting for the code editor
 * Custom fonts
 * Web OSC compatibility for Wick 
+* WickVR
