@@ -1,12 +1,9 @@
-***Core***
+***High Priority***
 
 * Better recursive timeline GUI
 * Insert frame (add frame between existing frames)
 * Copy/paste, drag to move, and drag to stretch frames
 * Tweens (implemented, need GUI for tweens still though)
-
-***High Priority***
-
 * Mobile Website
 * Sounds streaming in frames (howler.js can do this https://howlerjs.com/)
 * HitTest offset/xy tolerance/roundness, & rect rotation (could use https://github.com/jriecken/sat-js?)
