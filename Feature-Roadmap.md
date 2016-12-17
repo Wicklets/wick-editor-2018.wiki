@@ -12,7 +12,7 @@
 * Blob detection autocrop (http://blog.acipo.com/blob-detection-js/)
 * Preloaders
 * Frame thumbnails
-* Player that stretches to fill the whole screen
+* Player that stretches to fill the whole screen+Fullscreen mode
 * Fullscreen
 * Mouse rollover/rollout, mouseup events
 * Warning on WickObjects with same names on same frame
