@@ -1,7 +1,7 @@
 ***High Priority***
 
 * Compressed asset lookup list
-* Better recursive timeline GUI
+* Timeline that explains "recursive timelines" better
 * Insert frame (add frame between existing frames)
 * Copy/paste, drag to move, and drag to stretch frames
 * Tweens (implemented, need GUI for tweens still though)
