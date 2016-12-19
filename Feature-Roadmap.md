@@ -6,7 +6,7 @@
 * Player that stretches to fill the whole screen
 * Fullscreen mode
 * Warning on WickObjects with same names on same frame
-* Symbols with no scripts = group, gray border, Symbols with scripts = green border
+* Symbols with no scripts = group, gray/blue border, Symbols with scripts = green border
 * Keyboard shortcut for switching between scripting tabs
 * Left/right text alignment
 * Random range function
