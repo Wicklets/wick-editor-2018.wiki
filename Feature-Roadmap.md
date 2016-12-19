@@ -1,6 +1,6 @@
 ***High Priority***
 
-* Compressed asset lookup list
+* Compressed asset lookup table
 * Timeline that explains "recursive timelines" better
 * Insert frame (add frame between existing frames)
 * Copy/paste, drag to move, and drag to stretch frames
