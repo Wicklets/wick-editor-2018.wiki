@@ -1,5 +1,6 @@
 ***High Priority***
 
+* Compressed asset lookup list
 * Better recursive timeline GUI
 * Insert frame (add frame between existing frames)
 * Copy/paste, drag to move, and drag to stretch frames
@@ -20,7 +21,6 @@
 * Left/right text alignment
 * Random range function
 * New project dialogue 
-* Auto convert huge WAV files to ogg or something
 
 ***Experimental / Possible Future Additions***
 * Per-pixel effects / shaders
@@ -30,7 +30,6 @@
 * Tab/code view option for scripts
 * Per-pixel hitTest (like this https://github.com/jriecken/sat-js)
 * Builtin player runs in editor window instead of separate screen
-* Image commenting for the code editor
 * Custom fonts
 * Web OSC compatibility for Wick 
 * WebVR renderer
