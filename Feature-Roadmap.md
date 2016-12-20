@@ -2,7 +2,7 @@
 
 * Compressed asset lookup table
 * HitTest offset/xy tolerance/roundness, & rect rotation (could use https://github.com/jriecken/sat-js?)
-* Camera
+* Camera (Might be able to get away with using root object position)
 * Player that stretches to fill the whole screen
 * Fullscreen mode
 * Warning on WickObjects with same names on same frame
