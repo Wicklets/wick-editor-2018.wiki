@@ -9,6 +9,7 @@
 * Keyboard shortcut for switching between scripting tabs
 * Left/right text alignment
 * Random range function
+* Origin points for rotation
 
 ***Design stuff***
 
