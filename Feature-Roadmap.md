@@ -9,7 +9,6 @@
 * Keyboard shortcut for switching between scripting tabs
 * Left/right text alignment
 * Random range function
-* Origin points for rotation
 
 ***Design stuff***
 
@@ -23,6 +22,7 @@
 
 * Sounds streaming in frames (howler.js can do this https://howlerjs.com/)
 * Preloaders
+* Origin points for rotation
 * Frame thumbnails
 * Mouse rollover/rollout, mouseup events
 * Better GIF compression
