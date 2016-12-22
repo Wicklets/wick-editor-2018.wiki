@@ -1,4 +1,4 @@
-***Core***
+***Core (Finish over break)***
 
 * Compressed asset lookup table
 * HitTest offset/xy tolerance/roundness, & rect rotation (could use https://github.com/jriecken/sat-js?)
