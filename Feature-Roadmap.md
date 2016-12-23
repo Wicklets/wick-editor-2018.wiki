@@ -1,7 +1,5 @@
 ***Core (Finish over break)***
 
-* Compressed asset lookup table
-* HitTest offset/xy tolerance/roundness, & rect rotation (could use https://github.com/jriecken/sat-js?)
 * Warning on WickObjects with same names on same frame
 * Symbols with no scripts = group, gray/blue border, Symbols with scripts = green border
 * Keyboard shortcut for switching between scripting tabs
