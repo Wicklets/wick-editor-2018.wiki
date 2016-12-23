@@ -24,7 +24,6 @@
 * Better GIF compression
 * New project dialogue 
 * Per-pixel effects / shaders
-* Controller support
 * Tab/code view option for scripts
 * Per-pixel hitTest (like this https://github.com/jriecken/sat-js)
 * Builtin player runs in editor window instead of separate screen
@@ -32,6 +31,7 @@
 
 ***"External" stuff***
 
+* Controller support
 * Networked wick (http://gun.js.org/#step1 gun.js?)
 * In-browser tool for Wick project data extraction (images/sounds/scripts etc)
 * Web OSC compatibility for Wick 
