@@ -1,11 +1,3 @@
-***Core (Finish over break)***
-
-* Warning on WickObjects with same names on same frame
-* Symbols with no scripts = group, gray/blue border, Symbols with scripts = green border
-* Keyboard shortcut for switching between scripting tabs
-* Left/right text alignment
-* Random range function
-
 ***Design stuff***
 
 * Timeline that explains "recursive timelines" better
@@ -16,6 +8,9 @@
 
 ***Fancy***
 
+* Left/right text alignment
+* Random range function
+* Keyboard shortcut for switching between scripting tabs
 * Sounds streaming in frames (howler.js can do this https://howlerjs.com/)
 * Preloaders
 * Origin points for rotation
