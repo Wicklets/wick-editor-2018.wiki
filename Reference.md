@@ -1,7 +1,7 @@
 **Scope Keywords**
-* `this`
-* `root`
-* `parent`
+`this`
+`root`
+`parent`
 
 **Player**
 * `stopAllSounds()`
