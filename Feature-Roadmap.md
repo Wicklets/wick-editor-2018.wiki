@@ -8,6 +8,7 @@
 
 ***Big features***
 
+* Paintbrush/Eraser/Fill Bucket/Shapes
 * Per-pixel effects / shaders
 * Better GIF compression
 * Sounds streaming in frames (howler.js can do this https://howlerjs.com/)
