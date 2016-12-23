@@ -6,23 +6,26 @@
 * Tweens (implemented, need GUI for tweens still though)
 * Mobile Website
 
-***Fancy***
+***Big features***
 
-* Left/right text alignment
-* Random range function
-* Keyboard shortcut for switching between scripting tabs
+* Per-pixel effects / shaders
+* Better GIF compression
 * Sounds streaming in frames (howler.js can do this https://howlerjs.com/)
 * Preloaders
 * Origin points for rotation
 * Frame thumbnails
-* Mouse rollover/rollout, mouseup events
-* Better GIF compression
-* New project dialogue 
-* Per-pixel effects / shaders
 * Tab/code view option for scripts
 * Per-pixel hitTest (like this https://github.com/jriecken/sat-js)
 * Builtin player runs in editor window instead of separate screen
 * Custom fonts
+
+***Small changes***
+
+* Left/right text alignment
+* Random range function
+* Keyboard shortcut for switching between scripting tabs
+* Mouse rollover/rollout, mouseup events
+* New project dialogue 
 
 ***"External" stuff***
 
