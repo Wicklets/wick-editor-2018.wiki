@@ -4,7 +4,6 @@
 * Insert frame (add frame between existing frames)
 * Copy/paste, drag to move, and drag to stretch frames
 * Tweens (implemented, need GUI for tweens still though)
-* Mobile Website
 
 ***Big features***
 
