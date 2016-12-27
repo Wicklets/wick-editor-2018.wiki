@@ -22,7 +22,6 @@
 ***Small changes***
 
 * Left/right text alignment
-* Random range function
 * Keyboard shortcut for switching between scripting tabs
 * Mouse rollover/rollout, mouseup events
 * New project dialogue 
