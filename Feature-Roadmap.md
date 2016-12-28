@@ -22,6 +22,5 @@
 
 * Controller support
 * Networked wick (http://gun.js.org/#step1 gun.js?)
-* In-browser tool for Wick project data extraction (images/sounds/scripts etc)
 * Web OSC compatibility for Wick 
 * WebVR renderer
