@@ -24,3 +24,4 @@
 * Networked wick (http://gun.js.org/#step1 gun.js?)
 * Web OSC compatibility for Wick 
 * WebVR renderer
+* Mobile editor mode
