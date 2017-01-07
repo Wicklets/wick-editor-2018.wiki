@@ -10,6 +10,7 @@
 * Per-pixel hitTest (like this https://github.com/jriecken/sat-js)
 * Builtin player runs in editor window instead of separate screen
 * Custom fonts
+* Better potrace (more smoothing options, possibly faster) https://github.com/oov/potrace
 
 ***Small changes***
 
