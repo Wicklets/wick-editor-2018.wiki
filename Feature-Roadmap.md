@@ -4,7 +4,6 @@
 * Better GIF compression
 * Sounds streaming in frames (howler.js can do this https://howlerjs.com/)
 * Preloaders
-* Origin points for rotation
 * Frame thumbnails
 * Tab/code view option for scripts
 * Per-pixel hitTest (like this https://github.com/jriecken/sat-js)
