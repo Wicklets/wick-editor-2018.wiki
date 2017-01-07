@@ -1,7 +1,7 @@
 ***Big features***
 
 * Per-pixel effects / shaders
-* Better GIF compression
+* Better GIF/image compression
 * Sounds streaming in frames (howler.js can do this https://howlerjs.com/)
 * Preloaders
 * Frame thumbnails
@@ -10,6 +10,7 @@
 * Builtin player runs in editor window instead of separate screen
 * Custom fonts
 * Better potrace (more smoothing options, possibly faster) https://github.com/oov/potrace
+* zip archive separate files (for tiny project sizes)
 
 ***Small changes***
 
