@@ -1,5 +1,7 @@
 ***Big features***
 
+* GIF export
+* Webm export
 * Per-pixel effects / shaders
 * Better GIF/image compression
 * Sounds streaming in frames (howler.js can do this https://howlerjs.com/)
