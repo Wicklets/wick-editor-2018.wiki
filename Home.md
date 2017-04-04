@@ -7,3 +7,4 @@
 * Finish website layout
 * Create demos for website
 * Create tutorials for website
+* Electron app
