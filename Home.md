@@ -2,7 +2,7 @@
 
 * [Finish timeline GUI visuals and interactions](https://github.com/zrispo/wick/projects/4)
 * Implement Bryce's vector routines
-* Optimize fabric.js's drawing system
+* Optimize + add more options to fabric.js's drawing system
 * Design + implement new inspector
 * Finish website layout
 * Create demos for website
