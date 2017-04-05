@@ -4,7 +4,7 @@
 * Design + implement new inspector
 * Implement Bryce's vector routines for drawing tool
 * Optimize + add more options to fabric.js's drawing system
-* Finish website layout
+* Finish website pages
 * Create demos for website
 * Create tutorials for website
 
