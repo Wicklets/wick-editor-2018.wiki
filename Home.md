@@ -4,8 +4,8 @@
 
 * Electron app
 * Pen Tool
+* Drawing tools
 * Library API + GUI
-* Drawing tool improvements
 
 ### Design / CSS Styling - _Gautam, Cameron, Zach, Anna_
 
