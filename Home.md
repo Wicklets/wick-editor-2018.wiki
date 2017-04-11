@@ -10,10 +10,11 @@
 ### Design / CSS Styling - _Gautam, Cameron, Zach, Anna_
 
 * [Finish timeline GUI visuals and interactions](https://github.com/zrispo/wick/projects/4)
-* Design inspector interface
-* Design library interface
+* Design inspector
+* Design library
 * Design tweens interface
-* Design toolbar, tool options interface
+* Design toolbar
+* Design tool options interface
 
 ### Demos, Tutorials, Website - _Anna, Luca_
 
