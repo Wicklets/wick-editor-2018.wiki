@@ -3,7 +3,6 @@
 ### Engine / APIs - _Zach_
 
 * Electron app
-* Pen Tool
 * Drawing tools
 * Library API + GUI
 
