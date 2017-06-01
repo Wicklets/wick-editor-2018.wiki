@@ -26,12 +26,7 @@ Interface
  - Duplicate object name warning
 
 Drawing tools
- - Polygon/bezier drawing tool
- - SVG Import bugs
- - SVG Export frame
  - use paper.js to check selection box intersection / Selection box should use boolean ops (flash style)
- - Gradient + Gradient interface
- - Images import as SVG rects with image pattern
 
 Timeline
  - Lock/hide layer buttons
@@ -39,6 +34,7 @@ Timeline
  - Timeline should own sounds, not frames
 
 Other
+ - Add currentFrameName, currentFrameNumber to WickObject API
  - Objects with scripts need code icon
  - Shapeflag hitTest
  - Autoscroll on frame stretch
