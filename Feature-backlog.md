@@ -3,7 +3,7 @@
 ### If something in here is urgent, put it in the issue tracker
 
 GUI
- - Tweens look bad
+ - Tweens look bad and are annoying to work with
  - Splash Screen / "Wick Updated! <changes> Click here to see full changelog. Click here to discuss."
 
 External
