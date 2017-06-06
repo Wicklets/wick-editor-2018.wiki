@@ -4,4 +4,4 @@ Don't worry about renderer for now (SVG renderer bugs are in issue tracker for l
  - **Clone illustrator controls for path editing**
  - Images import as SVG rects with image pattern
  - Gradient + Gradient interface
- - SVG Import/Export
+ - SVG Import/Export bugs
