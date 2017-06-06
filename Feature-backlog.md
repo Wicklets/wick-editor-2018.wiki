@@ -5,6 +5,7 @@
 GUI
  - Tweens look bad and are annoying to work with
  - Splash Screen / "Wick Updated! <changes> Click here to see full changelog. Click here to discuss."
+ - little plus button for importing into asset library
 
 External
  - Electron app testing & bundling 
