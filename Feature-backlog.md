@@ -1,5 +1,3 @@
-# Feature backlog
-
 ### If something in here is urgent, put it in the issue tracker
 
 GUI
