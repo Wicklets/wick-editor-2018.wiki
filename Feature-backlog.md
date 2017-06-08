@@ -1,31 +1,18 @@
 ### If something in here is urgent, put it in the issue tracker
 
 GUI
- - Tweens look bad and are annoying to work with
  - Splash Screen / "Wick Updated! <changes> Click here to see full changelog. Click here to discuss."
  - little plus button for importing into asset library
 
-External
+Electron app
  - Electron app testing & bundling 
  - Electron app auto update / update button in about tab
-
-Website
- - Latest changes on homepage (load from a json)
- - Featured projects on homepage (maybe have to scroll down?)
- - Wick logo on homepage should be a wick project
- - About page
- - Finish demos
- - Forums
- - Tiny video tutorials (very tiny) - on simple interface/publishing stuff, maybe a little bit of code
+ - Load fonts locally
 
 Interface
  - "Convert to" vocabulary
  - Hotkeys in tooltips / hotkey settings window
- - Load fonts locally
- - Duplicate object name warning
-
-Drawing tools
- - use paper.js to check selection box intersection / Selection box should use boolean ops (flash style)
+ - Selection made with selection box should show up before you release the mouse
 
 Timeline
  - Lock/hide layer buttons
