@@ -1,7 +1,7 @@
 Ideas for fancy future features
 
  - 🔥🔥🔥 Gradient tool
- - 🔥🔥🔥 [Electron app](https://electron.atom.io/)
+ - 🔥🔥🔥 [Downloadable desktop version](https://electron.atom.io/)
  - 🔥🔥🔥 Pixel/sprite drawing mode
  - Fancy file imports (SWF, PSD, SVG, any other ideas?)
  - Video export w/ sound
