@@ -1,5 +1,6 @@
 Ideas for fancy future features
 
+ - 🔥🔥🔥 Vector drawing tool improvements
  - 🔥🔥🔥 Gradient tool
  - 🔥🔥🔥 [Downloadable desktop version](https://electron.atom.io/)
  - 🔥🔥🔥 Pixel/sprite drawing mode
