@@ -1,11 +1,11 @@
-Ideas for fancy future features
+Wick 0.3 Possible Features:
 
- - 🔥🔥🔥 Vector drawing tool improvements
- - 🔥🔥🔥 Gradient tool
- - 🔥🔥🔥 [Downloadable desktop version](https://electron.atom.io/)
- - 🔥🔥🔥 Pixel/sprite drawing mode
- - Fancy file imports (SWF, PSD, SVG, any other ideas?)
- - Video export w/ sound
- - Shape-based collision detection
- - Builtin physics?
- - Client/server networking
+ - Replace current renderer with [two.js](https://github.com/jonobr1/two.js)
+ - Vector drawing tool improvements
+ - Gradient tool
+ - SVG import/export, transparent PNG export
+
+Ideas for future features
+
+ - [Downloadable desktop version](https://electron.atom.io/)
+ - Fancy file imports (SWF, PSD, any other ideas?)
