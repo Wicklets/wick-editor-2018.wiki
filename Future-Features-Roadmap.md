@@ -1,9 +1,11 @@
 Wick 0.3 Possible Features:
 
- - Replace current renderer with [two.js](https://github.com/jonobr1/two.js)
  - Vector drawing tool improvements
  - Gradient tool
- - SVG import/export, transparent PNG export
+ - SVG import/export
+ - Transparent PNG export, 
+ - More GIF export options
+ - Images as SVG patterns + pattern scale/position/rotate tool
 
 Ideas for future features
 
