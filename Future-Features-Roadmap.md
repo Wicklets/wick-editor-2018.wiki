@@ -1,5 +1,6 @@
 Wick 0.3 Possible Features:
 
+ - Non-blurry SVGs in player
  - Vector drawing tool improvements
  - Gradient tool
  - SVG import/export
