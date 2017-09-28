@@ -1,4 +1,3 @@
  - The buttons left of the timeline (play/pause/onion skin/add/remove layers etc) need a redesign
- - The inspector needs a redesign
  - Add support for autosave for projects larger than 5mb using IndexedDB (5mb is so smol)
  - Right click menu is kind of a mess
