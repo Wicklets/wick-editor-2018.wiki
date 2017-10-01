@@ -1,5 +1,4 @@
-
-
+ - Dynamic SVGs in renderer + paths API (requires major engine rework)
  - Gradient tool
  - Images as SVG patterns + pattern scale/position/rotate tool
  - [Downloadable desktop version](https://electron.atom.io/)
