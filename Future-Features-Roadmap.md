@@ -1,4 +1,4 @@
-Ideas for future features
+
 
  - Gradient tool
  - Images as SVG patterns + pattern scale/position/rotate tool
