@@ -1,7 +1,22 @@
 These features would require major engine changes / lots of work, I (@zrispo) can't personally work on all of these, but maybe _you_ can! 
 
- - Dynamic SVGs in renderer + paths API
- - Gradient tool
- - Images as SVG patterns + pattern scale/position/rotate tool
- - [Downloadable desktop version](https://electron.atom.io/) (I have a working version of this, but it still needs an auto-update system)
- - SWF import / SWF asset ripping
+### Dynamic SVGs in renderer + paths API
+
+See issue [677](https://github.com/zrispo/wick/issues/677) and [639](https://github.com/zrispo/wick/issues/639)
+
+### Gradient tool
+
+Yup. A gradient tool would be nice
+
+### Images as SVG patterns + pattern scale/position/rotate tool
+
+This would make it easy to crop images 
+
+### [Downloadable desktop version](https://electron.atom.io/) 
+
+I have a working version of this, but it still needs an auto-update system.
+A desktop editor would be great for offline use, but would also allow us to use [lib2geom](http://lib2geom.sourceforge.net/) for fast SVG operations as well as [ffmpeg](https://www.ffmpeg.org/) for mp4/other video export
+
+### SWF import / SWF asset ripping
+
+This would make it super easy to get stuff out of SWFs and possibly even revive old flash games/animations.
