@@ -12,9 +12,9 @@ Yup. A gradient tool would be nice
 
 This would make it easy to crop images 
 
-### [Downloadable desktop version](https://electron.atom.io/) 
+### Downloadable desktop version 
 
-I have a working version of this, but it still needs an auto-update system.
+I have a working version of this using [electron](https://electron.atom.io/), but it still needs an auto-update system.
 A desktop editor would be great for offline use, but would also allow us to use [lib2geom](http://lib2geom.sourceforge.net/) for fast SVG operations as well as [ffmpeg](https://www.ffmpeg.org/) for mp4/other video export
 
 ### SWF import / SWF asset ripping
