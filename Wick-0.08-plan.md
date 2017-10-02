@@ -1,0 +1,4 @@
+ - Get new brush working (based on [this one](https://github.com/calvinmetcalf/deckdemo/blob/master/out/examples/Tools/Dripping%20Brush.html)
+ - Experiment with pressure sensitivity for new brush
+ - Update scripting API
+ - Create new demos using updated scripting API
