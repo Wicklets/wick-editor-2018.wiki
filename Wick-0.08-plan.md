@@ -2,3 +2,4 @@
  - Experiment with pressure sensitivity for new brush
  - Update scripting API
  - Create new demos using updated scripting API
+ - Add window that lists all hotkeys
