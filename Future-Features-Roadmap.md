@@ -6,11 +6,7 @@ See issue [677](https://github.com/zrispo/wick/issues/677) and [639](https://git
 
 ### Snap to grid / Snap align
 
-
-
 ### Gradient tool
-
-Yup. A gradient tool would be nice
 
 ### Images as SVG patterns + pattern scale/position/rotate tool
 
