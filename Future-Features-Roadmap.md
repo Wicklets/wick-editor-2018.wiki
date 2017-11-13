@@ -17,6 +17,10 @@ This would make it easy to crop images
 I have a working version of this using [electron](https://electron.atom.io/), but it still needs an auto-update system.
 A desktop editor would be great for offline use, but would also allow us to use [lib2geom](http://lib2geom.sourceforge.net/) for fast SVG operations as well as [ffmpeg](https://www.ffmpeg.org/) for mp4/other video export
 
+### Fancier GUI
+
+Possible improvements: Use [jquery spinner](https://jqueryui.com/spinner/), [Golden Layout](https://golden-layout.com/)
+
 ### SWF import / SWF asset ripping
 
 This would make it super easy to get stuff out of SWFs and possibly even revive old flash games/animations.
