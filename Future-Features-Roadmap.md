@@ -1,5 +1,9 @@
 These features would require major engine changes / lots of work, I (@zrispo) can't personally work on all of these right now, but maybe some people can get together and we can build them together ❤️
 
+### New timeline
+
+The current timeline is a pain to work with. 
+
 ### Dynamic SVGs in renderer + paths API
 
 See issue [677](https://github.com/zrispo/wick/issues/677) and [639](https://github.com/zrispo/wick/issues/639)
@@ -7,6 +11,12 @@ See issue [677](https://github.com/zrispo/wick/issues/677) and [639](https://git
 ### Snap to grid / Snap align
 
 ### Gradient tool
+
+### Mouse X/Y displayed on screen
+
+### "Prototype" and "Instance" model
+
+Essentially we need a way to do what you do in Flash where you can create a MovieClip and create instances of it from the library.
 
 ### Images as SVG patterns + pattern scale/position/rotate tool
 
