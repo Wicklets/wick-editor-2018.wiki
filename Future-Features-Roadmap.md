@@ -1,8 +1,4 @@
-These features would require major engine changes / lots of work, I (@zrispo) can't personally work on all of these right now, but maybe some people can get together and we can build them together ❤️
-
-### New timeline
-
-The current timeline is a pain to work with. 
+Some of these features would require major engine changes / lots of work, I (@zrispo) can't personally work on all of these right now, but maybe some people can get together and we can build them together ❤️
 
 ### Dynamic SVGs in renderer + paths API
 
